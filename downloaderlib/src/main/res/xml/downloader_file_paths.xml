@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="downloader_files" path="." />
+    <cache-path name="downloader_cache" path="." />
+    <external-files-path name="downloader_external" path="." />
+</paths>
